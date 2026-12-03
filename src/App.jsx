@@ -8,7 +8,7 @@ const SUPABASE_URL = "https://zjmqpylfpvawzrogycqi.supabase.co";
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpqbXFweWxmcHZhd3pyb2d5Y3FpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODEyMDIwNzQsImV4cCI6MjA5Njc3ODA3NH0.O0q9-k-dhuIXI0LEQ9WTvz2ekIkaALjrs_C-WDb3rRk";
 // ============================================================
 
-const WHATSAPP_NUMBER = "50368496398";
+const WHATSAPP_NUMBER = "50360136846";
 const INSTAGRAM_URL = "https://instagram.com/pitstopelsalvador";
 const ADMIN_PASSWORD = "Pitstopsv3110!";
 
@@ -2400,7 +2400,7 @@ export default function App() {
           </div>
           <div>
             <div style={S.footerColTitle}>Contacto</div>
-            <a className="ftlink" href={waGeneral} target="_blank" rel="noopener noreferrer" style={{ ...S.footerLink, textDecoration: "none", display: "block" }}>WhatsApp — +503 6849 6398</a>
+            <a className="ftlink" href={waGeneral} target="_blank" rel="noopener noreferrer" style={{ ...S.footerLink, textDecoration: "none", display: "block" }}>WhatsApp — +503 6013 6846</a>
             <a className="ftlink" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" style={{ ...S.footerLink, textDecoration: "none", display: "block" }}>Instagram — @pitstopelsalvador</a>
             <div style={S.footerLink}>El Salvador</div>
           </div>
